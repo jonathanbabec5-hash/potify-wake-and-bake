@@ -4,7 +4,7 @@
 
 | If you are… | Start here | Try this |
 | --- | --- | --- |
-| A viewer | [Read an episode worksheet](examples/issue.json) | Look for the observation time and chart source. |
+| A viewer | [Read the fictional worked episode](examples/worked-episode.json) | Look for the observation time and chart source. |
 | An editor | [Inspect the renderer](src/render.py) | Trace a price statement back to a dated source. |
 | A contributor | [Explore the project tree](docs/DIRECTORY.md) | Suggest a missing evidence field using fictional data. |
 
@@ -25,8 +25,11 @@ Use the example to trace a single price statement back to its chart and time. If
 Python 3.10 or newer. The project uses the standard library.
 
 ```sh
+python3 src/render.py examples/worked-episode.json
 python3 src/render.py examples/issue.json
 ```
+
+Compare Chart 6 in the worked episode with the single row of [fictional candle data](examples/fictional-candles.csv). The blank worksheet remains available for your own observations.
 
 Review one episode worksheet. The worksheet supports the source-only 22:00 ET review. Draft a continuous 60–90 second script, or roughly two minutes for the supplied seven-chart format. Supply the pair, chart interval, time zone, observation date and reliable source. The renderer produces a local draft.
 

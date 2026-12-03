@@ -1,0 +1,55 @@
+{
+  "title": "Wake & Bake · Fictional chart walkthrough",
+  "sections": [
+    {
+      "heading": "Observation time and verified mint",
+      "note": "Fictional training worksheet. Observation time is 2026-04-10 09:16 UTC. DEMO/UNIT is an invented pair with no mint or on-chain deployment.",
+      "source": null
+    },
+    {
+      "heading": "Chart 1 · Macro structure",
+      "note": "",
+      "source": null
+    },
+    {
+      "heading": "Chart 2 · Volume",
+      "note": "",
+      "source": null
+    },
+    {
+      "heading": "Chart 3 · Trendlines",
+      "note": "",
+      "source": null
+    },
+    {
+      "heading": "Chart 4 · Market structure",
+      "note": "",
+      "source": null
+    },
+    {
+      "heading": "Chart 5 · Macro channel",
+      "note": "",
+      "source": null
+    },
+    {
+      "heading": "Chart 6 · 15-minute check",
+      "note": "Source type: synthetic OHLC CSV. The DEMO/UNIT 15-minute interval starting at 09:00 UTC on 2026-04-10 opens at 10 units and closes at 11. Compare the open and close columns of the only data row in fictional-candles.csv.",
+      "source": "https://github.com/jonathanbabec5-hash/potify-wake-and-bake/blob/main/examples/fictional-candles.csv"
+    },
+    {
+      "heading": "Chart 7 · Fibonacci level map",
+      "note": "",
+      "source": null
+    },
+    {
+      "heading": "What changed and what remains unknown",
+      "note": "The example candle closes one unit above its open. Volume is unknown because the CSV has no volume field. The other intervals have no observations in this fixture.",
+      "source": null
+    },
+    {
+      "heading": "Video captions, source attribution and review",
+      "note": "",
+      "source": null
+    }
+  ]
+}

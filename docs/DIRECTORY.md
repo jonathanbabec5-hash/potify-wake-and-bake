@@ -18,7 +18,9 @@ potify-wake-and-bake/
 │   │   ├── 05_POTIFY_VERTICAL.png
 │   │   ├── 06_POTIFY_VERTICAL.png
 │   │   └── 07_POTIFY_VERTICAL.png
-│   └── issue.json
+│   ├── fictional-candles.csv
+│   ├── issue.json
+│   └── worked-episode.json
 ├── src/
 │   └── render.py
 ├── tests/
